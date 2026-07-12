@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { GitBranch, Link, Mail } from "lucide-react";
 import { navLinks, profile } from "@/lib/data";
 
 export default function Footer() {
@@ -18,10 +18,10 @@ export default function Footer() {
         </div>
         <div className="foot-social">
           <a href={profile.githubUrl} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <Github size={16} />
+            <GitBranch size={16} />
           </a>
           <a href={profile.linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <Linkedin size={16} />
+            <Link size={16} />
           </a>
           <a href={`mailto:${profile.email}`} aria-label="Email">
             <Mail size={16} />
