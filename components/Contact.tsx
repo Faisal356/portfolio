@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Linkedin, Github, Download } from "lucide-react";
+import { Mail, Phone, MapPin, Download, GitBranch, Link } from "lucide-react";
 import { profile } from "@/lib/data";
 
 export default function Contact() {
@@ -49,7 +49,7 @@ export default function Contact() {
             data-reveal
           >
             <div className="ico">
-              <Linkedin size={19} />
+              <Link size={19} />
             </div>
             <div>
               <div className="lab">LinkedIn</div>
@@ -65,7 +65,7 @@ export default function Contact() {
             data-reveal
           >
             <div className="ico">
-              <Github size={19} />
+              <GitBranch size={19} />
             </div>
             <div>
               <div className="lab">GitHub</div>
